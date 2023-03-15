@@ -4,3 +4,9 @@ Welcome to the Smart-Beauty-Architecture wiki!
 
 ![image](https://user-images.githubusercontent.com/45045809/225394666-7e804c24-00ef-4360-8e9b-85f5d0dd18ed.png)
 
+![image](https://user-images.githubusercontent.com/45045809/225396403-78754ade-d211-4551-a163-b65882f1fa72.png)
+
+![image](https://user-images.githubusercontent.com/45045809/225396997-261475ac-4973-4027-804e-8e1175422152.png)
+
+![image](https://user-images.githubusercontent.com/45045809/225408545-46239352-05cf-4bb3-8140-a4c9f50a2cec.png)
+
