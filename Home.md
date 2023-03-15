@@ -10,3 +10,5 @@ Welcome to the Smart-Beauty-Architecture wiki!
 
 ![image](https://user-images.githubusercontent.com/45045809/225408545-46239352-05cf-4bb3-8140-a4c9f50a2cec.png)
 
+![image](https://user-images.githubusercontent.com/45045809/225439898-edffcee2-d823-43cc-af4f-a58b1f8fefc1.png)
+
